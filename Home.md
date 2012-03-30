@@ -1,0 +1,1 @@
+Welcome to the Client-Server-Hangman-game-in-C-plus-plus wiki!
